@@ -23,11 +23,9 @@ jobs:
       - name: Run go vet
         run: go vet ./...
       - name: Run go build
-        run: go build ./...
-      - name: output test text file
-        run: echo workada > ./test.txt
+        run: go build ./... -o bin/workada
       - name: Testing upload-artifact action
         uses: actions/upload-artifact@v7
         with:
-          path: ./test.txt
+          path: bin/workada
           archive: false
