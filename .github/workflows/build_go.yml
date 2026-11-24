@@ -24,7 +24,9 @@ jobs:
         run: go vet ./...
       - name: Run go build
         run: go build -o bin/workada ./...
-      - name: Testing upload-artifact action
+      - name: Run binary
+        run: bin/workada
+      - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
           path: bin/workada
