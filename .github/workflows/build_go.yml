@@ -23,7 +23,7 @@ jobs:
       - name: Run go vet
         run: go vet ./...
       - name: Run go build
-        run: go build ./... -o bin/workada
+        run: go build -o bin/workada ./...
       - name: Testing upload-artifact action
         uses: actions/upload-artifact@v7
         with:
